@@ -12,10 +12,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/yanatan16/passport-youtube-v3.git"
+    "url": "git+https://github.com/yanatan16/passport-youtube-v3.git"
   },
   "bugs": {
-    "url": "http://github.com/yanatan16/passport-youtube-v3/issues"
+    "url": "https://github.com/yanatan16/passport-youtube-v3/issues"
   },
   "author": {
     "name": "Jon Eisen",
